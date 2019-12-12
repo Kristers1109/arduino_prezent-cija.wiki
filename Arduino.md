@@ -16,7 +16,7 @@
  ir maza, pilnīga un breadboardam draudzīga plate, kuras pamatā ir ATmega328 (Arduino Nano 3.x). Tam ir vairāk vai mazāk tāda pati Arduino Duemilanove funkcionalitāte, bet citā paketē. Tam trūkst tikai līdzstrāvas kontaktligzdas, un tas darbojas ar Mini-B USB kabeli, nevis parasto.
 
 
- Kā var programmēt arduino?
+ # Kā var programmēt arduino?
  Arduino funkcijas tiek programmētas Java un izmantotas C/C++ programēšnas valodas. Atvērtā pirmkoda Arduino programmatūra (IDE) ļauj ērti rakstīt kodu un augšupielādēt to boardā. Tas darbojas sistēmās Windows, Mac OS X un Linux. Vide ir rakstīta Java un balstīta uz Processing un citu atvērtā pirmkoda programmatūru.
  Esmu saskāries ar Java un JavaScript programmēšanas valodām, un ar to palīdzību līdz šim veidoju web lapu.
 
@@ -28,6 +28,18 @@
  Atrast Arduino projektus. https://github.com/ 
  Atmega 328 skaidrojums. https://www.theengineeringprojects.com/2017/08/introduction-to-atmega328.html 
  Arduino desktop IDE izmantošana. https://create.arduino.cc/projecthub/Arduino_Genuino/getting-started-with-the-arduino- desktop-ide-623be4
+
+# Kā sagatovties darbam ar arduino?
+Pieslēgt pamatplati strāvas avotam (ar DC konektoru)
+
+Izveidot savienojumu ar internetu
+
+Uz pc instalēt arduino programmu
+
+Pievienot vajadzīgās komponentes
+
+Uzprogrammēt vajadzīgās funkcijas
+
 
 # projekti, ko vēlētos uztaisīt:
  1. Pirkstu nospieduma durvju slēdzis.
