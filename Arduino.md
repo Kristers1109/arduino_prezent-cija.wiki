@@ -3,11 +3,10 @@ Wiki page par Arduino.
 
 Arduino ir atvērtā pirmkoda aparatūra
 ražo single board mikrokontrolierus un mikrokontrolieru komplektus digitālo ierīču veidošanai.
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjh_Yjuv6_mAhUn-yoKHQXdAD0QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.elfadistrelec.lv%2Flv%2Fmicrocontroller-board-uno-arduino-a000066%2Fp%2F11038919&psig=AOvVaw22BWoAk7w1M8z1wm0cDQDf&ust=1576218962606196)
 
 
 Atmega 328 ir viena čipa mikrokontrollieris.
-
+![](https://www.google.com/search?q=atmega328&sxsrf=ACYBGNT6sUbr7Ha6W7mkC45cqYBFvngtbQ:1576132753820&source=lnms&tbm=isch&sa=X&ved=2ahUKEwig5KOHwK_mAhVkx4sKHVg7DiIQ_AUoAXoECAsQAw&biw=1360&bih=625#imgrc=XiOExnpyHWS88M:)
 Arduino Nano ir maza, pilnīga un breadboardam draudzīga plate, kuras pamatā ir ATmega328 (Arduino Nano 3.x). Tam ir vairāk vai mazāk tāda pati Arduino Duemilanove funkcionalitāte, bet citā paketē. Tam trūkst tikai līdzstrāvas kontaktligzdas, un tas darbojas ar Mini-B USB kabeli, nevis parasto.
 
 Kā var programmēt arduino?
